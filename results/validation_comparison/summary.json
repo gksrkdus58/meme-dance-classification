@@ -1,0 +1,65 @@
+{
+  "evaluation": "expanded validation, not final test",
+  "models": [
+    {
+      "model": "normalized",
+      "checkpoint": "checkpoints/best_normalized_mlp.pth",
+      "original_correct": 2,
+      "original_total": 3,
+      "additional_correct": 1,
+      "additional_total": 2,
+      "video_correct": 3,
+      "video_total": 5,
+      "video_accuracy": 0.6,
+      "per_class_video_accuracy": {
+        "floss": 0.5,
+        "gangnam": 0.0,
+        "take_1": 1.0
+      },
+      "macro_video_accuracy": 0.5,
+      "window_correct": 52,
+      "window_total": 79,
+      "window_accuracy": 0.6582278481012658
+    },
+    {
+      "model": "dropout",
+      "checkpoint": "checkpoints/best_dropout_mlp.pth",
+      "original_correct": 2,
+      "original_total": 3,
+      "additional_correct": 1,
+      "additional_total": 2,
+      "video_correct": 3,
+      "video_total": 5,
+      "video_accuracy": 0.6,
+      "per_class_video_accuracy": {
+        "floss": 1.0,
+        "gangnam": 0.0,
+        "take_1": 0.5
+      },
+      "macro_video_accuracy": 0.5,
+      "window_correct": 53,
+      "window_total": 79,
+      "window_accuracy": 0.6708860759493671
+    },
+    {
+      "model": "dropout_added",
+      "checkpoint": "checkpoints/best_dropout_added.pth",
+      "original_correct": 3,
+      "original_total": 3,
+      "additional_correct": 1,
+      "additional_total": 2,
+      "video_correct": 4,
+      "video_total": 5,
+      "video_accuracy": 0.8,
+      "per_class_video_accuracy": {
+        "floss": 1.0,
+        "gangnam": 1.0,
+        "take_1": 0.5
+      },
+      "macro_video_accuracy": 0.8333333333333334,
+      "window_correct": 46,
+      "window_total": 79,
+      "window_accuracy": 0.5822784810126582
+    }
+  ]
+}

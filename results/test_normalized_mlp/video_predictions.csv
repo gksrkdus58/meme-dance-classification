@@ -1,0 +1,4 @@
+file,actual,predicted,correct,frames,windows,prob_floss,prob_gangnam,prob_take_1
+data/processed/test/floss/플로스_target.npy,floss,floss,True,173,10,0.5115373134613037,0.07511003315448761,0.4133526384830475
+data/processed/test/gangnam/강남스타일_target.npy,gangnam,gangnam,True,222,13,0.019289685413241386,0.7961313724517822,0.18457897007465363
+data/processed/test/take_1/L을 가져가_target.npy,take_1,take_1,True,138,8,0.04146977514028549,0.402483195066452,0.5560470223426819

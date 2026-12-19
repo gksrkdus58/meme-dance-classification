@@ -1,0 +1,41 @@
+{
+  "experiment": "normalized positions and velocities",
+  "input_shape": [
+    30,
+    198
+  ],
+  "hidden_layers": [
+    128,
+    64
+  ],
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "features": {
+    "positions": "same normalization as normalized_mlp",
+    "velocities": "position difference multiplied by 30",
+    "first_frame_velocity": 0,
+    "order": "99 position features, then 99 velocity features"
+  },
+  "class_weights": null,
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "train_sequences": 127,
+  "val_sequences": 53,
+  "parameter_count": 768899,
+  "best_epoch": 1,
+  "best_val_accuracy": 0.6037735849056604,
+  "best_epoch_metrics": {
+    "epoch": 1,
+    "train_loss": 0.9542553387288972,
+    "train_acc": 0.4881889763779528,
+    "val_loss": 0.8419839222476168,
+    "val_acc": 0.6037735849056604
+  },
+  "torch_version": "2.14.1",
+  "device": "cpu"
+}

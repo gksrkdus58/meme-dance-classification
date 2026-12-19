@@ -1,0 +1,5 @@
+# 새 원본 영상에서 관절을 추출할 때만 추가 설치
+-r requirements.txt
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+imageio-ffmpeg

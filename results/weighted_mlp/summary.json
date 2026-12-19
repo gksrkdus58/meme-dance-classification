@@ -1,0 +1,42 @@
+{
+  "experiment": "class-weighted cross entropy",
+  "model": "MLP: 2970 -> 128 -> 64 -> classes",
+  "input_shape": [
+    30,
+    99
+  ],
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "train_sequences": 127,
+  "val_sequences": 53,
+  "class_counts": [
+    25,
+    45,
+    57
+  ],
+  "class_weights": [
+    1.693333387374878,
+    0.9407407641410828,
+    0.7426900863647461
+  ],
+  "train_loss_type": "weighted cross entropy",
+  "val_loss_type": "unweighted cross entropy",
+  "best_epoch": 3,
+  "best_val_accuracy": 0.49056603773584906,
+  "best_epoch_metrics": {
+    "epoch": 3,
+    "train_loss": 0.8637809764587391,
+    "train_acc": 0.6220472440944882,
+    "val_loss": 0.9658217711268731,
+    "val_acc": 0.49056603773584906
+  },
+  "torch_version": "2.14.1",
+  "device": "cpu"
+}

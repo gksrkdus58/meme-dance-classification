@@ -1,0 +1,53 @@
+{
+  "experiment": "dropout MLP with one added gangnam video",
+  "dataset": "data/dataset_added",
+  "input_shape": [
+    30,
+    99
+  ],
+  "hidden_layers": [
+    128,
+    64
+  ],
+  "dropout": 0.3,
+  "normalization": "hip centering and median torso length",
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "train_sequences": 129,
+  "val_sequences": 53,
+  "best_epoch": 2,
+  "best_val_accuracy": 0.7547169811320755,
+  "best_epoch_metrics": {
+    "epoch": 2,
+    "train_loss": 0.8468421394972838,
+    "train_acc": 0.5813953488372093,
+    "val_loss": 0.7537750005722046,
+    "val_acc": 0.7547169811320755
+  },
+  "val_confusion_matrix": [
+    [
+      5,
+      0,
+      3
+    ],
+    [
+      0,
+      22,
+      0
+    ],
+    [
+      0,
+      10,
+      13
+    ]
+  ],
+  "torch_version": "2.14.1",
+  "device": "cpu"
+}

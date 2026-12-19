@@ -1,0 +1,16 @@
+model,group,source,actual,predicted,correct,windows,correct_windows,prob_floss,prob_gangnam,prob_take_1
+normalized,original,data/processed/train_val/floss/플로스1_target.npy,floss,floss,True,8,7,0.565154492855072,0.05718771740794182,0.37765777111053467
+normalized,original,data/processed/train_val/gangnam/강남스타일2_target.npy,gangnam,take_1,False,22,6,0.02396485023200512,0.2069464772939682,0.7690886855125427
+normalized,original,data/processed/train_val/take_1/L을 가져가1_target.npy,take_1,take_1,True,23,23,0.08648988604545593,0.028902875259518623,0.8846072554588318
+normalized,additional,data/processed/extra_val/floss/플로스_추가검증_target.npy,floss,take_1,False,9,0,0.38381707668304443,0.06530188769102097,0.5508810877799988
+normalized,additional,data/processed/extra_val/take_1/L을가져가_추가검증_target.npy,take_1,take_1,True,17,16,0.06268540024757385,0.29529958963394165,0.6420149803161621
+dropout,original,data/processed/train_val/floss/플로스1_target.npy,floss,floss,True,8,8,0.5411140322685242,0.1636510193347931,0.29523491859436035
+dropout,original,data/processed/train_val/gangnam/강남스타일2_target.npy,gangnam,take_1,False,22,8,0.08947307616472244,0.3098100423812866,0.6007168292999268
+dropout,original,data/processed/train_val/take_1/L을 가져가1_target.npy,take_1,take_1,True,23,23,0.21830691397190094,0.14657148718833923,0.6351215243339539
+dropout,additional,data/processed/extra_val/floss/플로스_추가검증_target.npy,floss,floss,True,9,8,0.4601726531982422,0.18576756119728088,0.3540598154067993
+dropout,additional,data/processed/extra_val/take_1/L을가져가_추가검증_target.npy,take_1,gangnam,False,17,6,0.13422289490699768,0.43705660104751587,0.4287205636501312
+dropout_added,original,data/processed/train_val/floss/플로스1_target.npy,floss,floss,True,8,7,0.3906335234642029,0.28870075941085815,0.32066574692726135
+dropout_added,original,data/processed/train_val/gangnam/강남스타일2_target.npy,gangnam,gangnam,True,22,14,0.12086007744073868,0.5277317762374878,0.35140812397003174
+dropout_added,original,data/processed/train_val/take_1/L을 가져가1_target.npy,take_1,take_1,True,23,18,0.2389903962612152,0.34673136472702026,0.4142782688140869
+dropout_added,additional,data/processed/extra_val/floss/플로스_추가검증_target.npy,floss,floss,True,9,7,0.3583222031593323,0.3088730573654175,0.33280473947525024
+dropout_added,additional,data/processed/extra_val/take_1/L을가져가_추가검증_target.npy,take_1,gangnam,False,17,0,0.12857219576835632,0.5792869925498962,0.2921407222747803

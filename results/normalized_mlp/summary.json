@@ -1,0 +1,43 @@
+{
+  "experiment": "hip centering and torso normalization",
+  "model": "MLP: 2970 -> 128 -> 64 -> classes",
+  "input_shape": [
+    30,
+    99
+  ],
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "normalization": {
+    "center": "per-frame midpoint of joints 23 and 24",
+    "scale": "per-sequence median distance between hip midpoint and shoulder midpoint",
+    "shoulder_joints": [
+      11,
+      12
+    ],
+    "hip_joints": [
+      23,
+      24
+    ]
+  },
+  "class_weights": null,
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "train_sequences": 127,
+  "val_sequences": 53,
+  "best_epoch": 3,
+  "best_val_accuracy": 0.6792452830188679,
+  "best_epoch_metrics": {
+    "epoch": 3,
+    "train_loss": 0.3967787667991608,
+    "train_acc": 0.952755905511811,
+    "val_loss": 1.2813525413567166,
+    "val_acc": 0.6792452830188679
+  },
+  "torch_version": "2.14.1",
+  "device": "cpu"
+}

@@ -1,0 +1,4 @@
+file,actual,actual_display,predicted,predicted_display,correct,frames,fps,windows,unity_csv,prob_floss,prob_gangnam,prob_take_1
+data/processed/test/floss/플로스_target.npy,floss,플로스,floss,플로스,True,173,30,10,data/output/demo_final/floss_motion.csv,0.3790665864944458,0.3063522279262543,0.31458115577697754
+data/processed/test/gangnam/강남스타일_target.npy,gangnam,강남스타일,gangnam,강남스타일,True,222,30,13,data/output/demo_final/gangnam_motion.csv,0.09688019752502441,0.7076170444488525,0.19550272822380066
+data/processed/test/take_1/L을 가져가_target.npy,take_1,L을 가져가,gangnam,강남스타일,False,138,30,8,data/output/demo_final/take_1_motion.csv,0.12704531848430634,0.6094281673431396,0.2635265290737152

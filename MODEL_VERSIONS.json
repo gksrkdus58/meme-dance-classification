@@ -1,0 +1,42 @@
+{
+  "demo": {
+    "checkpoint": "checkpoints/best_dropout_added.pth",
+    "record_directories": [
+      "results/demo_final",
+      "results/test_dropout_added",
+      "results/validation_comparison"
+    ],
+    "original_validation_windows": {
+      "correct": 39,
+      "total": 53
+    },
+    "expanded_validation_videos": {
+      "correct": 4,
+      "total": 5
+    },
+    "test_videos": {
+      "correct": 2,
+      "total": 3
+    },
+    "test_windows": {
+      "correct": 23,
+      "total": 31
+    },
+    "sha256": "694a0297659497b829f951b1d474d048b8f2eb9adcaef7ca72d0ae7dc9da845b"
+  },
+  "trimmed_training": {
+    "checkpoint": "checkpoints/best_dropout_added_trimmed.pth",
+    "duplicate_checkpoint": "results/dropout_added/best_mlp.pth",
+    "record_directory": "results/dropout_added",
+    "original_validation_windows": {
+      "correct": 40,
+      "total": 53
+    },
+    "sha256": "860bb250d376349b3b4360dcf0b369bd8231426c41a4a7de4f758fd9021344cf"
+  },
+  "future_retraining": {
+    "checkpoint": "checkpoints/best_dropout_added_retrained.pth",
+    "record_directory": "results/dropout_added_retrained",
+    "included": false
+  }
+}

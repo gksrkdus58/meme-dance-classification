@@ -1,0 +1,55 @@
+{
+  "model": "checkpoints/best_dropout_added.pth",
+  "model_sha256": "694a0297659497b829f951b1d474d048b8f2eb9adcaef7ca72d0ae7dc9da845b",
+  "evaluation": "이미 확인한 기존 테스트 영상 재평가",
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "sequence_length": 30,
+  "stride": 15,
+  "fps": 30,
+  "video_aggregation": "시퀀스별 예측 확률의 평균",
+  "video_correct": 2,
+  "video_total": 3,
+  "video_accuracy": 0.6666666666666666,
+  "window_correct": 23,
+  "window_total": 31,
+  "window_accuracy": 0.7419354838709677,
+  "video_confusion_matrix": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "window_confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      13,
+      0
+    ],
+    [
+      0,
+      8,
+      0
+    ]
+  ],
+  "unity_directory": "data/output/demo_final"
+}

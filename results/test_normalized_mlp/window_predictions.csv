@@ -1,0 +1,32 @@
+file,window_index,start_frame,end_frame_exclusive,actual,predicted,correct,prob_floss,prob_gangnam,prob_take_1
+data/processed/test/floss/플로스_target.npy,0,0,30,floss,take_1,False,0.45595449209213257,0.08173217624425888,0.46231332421302795
+data/processed/test/floss/플로스_target.npy,1,15,45,floss,floss,True,0.5292432904243469,0.09543818235397339,0.3753185272216797
+data/processed/test/floss/플로스_target.npy,2,30,60,floss,floss,True,0.5055735111236572,0.07949124276638031,0.41493523120880127
+data/processed/test/floss/플로스_target.npy,3,45,75,floss,floss,True,0.5384576916694641,0.07036057114601135,0.39118170738220215
+data/processed/test/floss/플로스_target.npy,4,60,90,floss,floss,True,0.52921462059021,0.06693032383918762,0.4038550853729248
+data/processed/test/floss/플로스_target.npy,5,75,105,floss,floss,True,0.4860517680644989,0.06828299164772034,0.44566527009010315
+data/processed/test/floss/플로스_target.npy,6,90,120,floss,floss,True,0.47699859738349915,0.0692378357052803,0.45376351475715637
+data/processed/test/floss/플로스_target.npy,7,105,135,floss,floss,True,0.5313873291015625,0.07859034836292267,0.39002230763435364
+data/processed/test/floss/플로스_target.npy,8,120,150,floss,floss,True,0.5579906105995178,0.07725321501493454,0.36475616693496704
+data/processed/test/floss/플로스_target.npy,9,135,165,floss,floss,True,0.5045014023780823,0.06378340721130371,0.4317152202129364
+data/processed/test/gangnam/강남스타일_target.npy,0,0,30,gangnam,gangnam,True,0.02106013521552086,0.8170366883277893,0.16190314292907715
+data/processed/test/gangnam/강남스타일_target.npy,1,15,45,gangnam,gangnam,True,0.01692936196923256,0.8398829102516174,0.14318764209747314
+data/processed/test/gangnam/강남스타일_target.npy,2,30,60,gangnam,gangnam,True,0.01801096834242344,0.8308349251747131,0.1511540710926056
+data/processed/test/gangnam/강남스타일_target.npy,3,45,75,gangnam,gangnam,True,0.019771452993154526,0.8026326894760132,0.1775958240032196
+data/processed/test/gangnam/강남스타일_target.npy,4,60,90,gangnam,gangnam,True,0.021690379828214645,0.7827725410461426,0.19553706049919128
+data/processed/test/gangnam/강남스타일_target.npy,5,75,105,gangnam,gangnam,True,0.02802986465394497,0.7365192770957947,0.2354508340358734
+data/processed/test/gangnam/강남스타일_target.npy,6,90,120,gangnam,gangnam,True,0.02941569872200489,0.7189983129501343,0.2515859603881836
+data/processed/test/gangnam/강남스타일_target.npy,7,105,135,gangnam,gangnam,True,0.02058514766395092,0.7934115529060364,0.18600332736968994
+data/processed/test/gangnam/강남스타일_target.npy,8,120,150,gangnam,gangnam,True,0.015760337933897972,0.822300910949707,0.16193881630897522
+data/processed/test/gangnam/강남스타일_target.npy,9,135,165,gangnam,gangnam,True,0.01614246517419815,0.8276082873344421,0.1562492549419403
+data/processed/test/gangnam/강남스타일_target.npy,10,150,180,gangnam,gangnam,True,0.01565335877239704,0.8129808306694031,0.17136578261852264
+data/processed/test/gangnam/강남스타일_target.npy,11,165,195,gangnam,gangnam,True,0.012666993774473667,0.8041931390762329,0.1831398755311966
+data/processed/test/gangnam/강남스타일_target.npy,12,180,210,gangnam,gangnam,True,0.015049782581627369,0.7605350613594055,0.22441518306732178
+data/processed/test/take_1/L을 가져가_target.npy,0,0,30,take_1,take_1,True,0.07561015337705612,0.21039848029613495,0.7139913439750671
+data/processed/test/take_1/L을 가져가_target.npy,1,15,45,take_1,take_1,True,0.028806688264012337,0.38423457741737366,0.5869587063789368
+data/processed/test/take_1/L을 가져가_target.npy,2,30,60,take_1,take_1,True,0.030508020892739296,0.4817785322666168,0.4877135157585144
+data/processed/test/take_1/L을 가져가_target.npy,3,45,75,take_1,take_1,True,0.030380120500922203,0.4789828062057495,0.49063703417778015
+data/processed/test/take_1/L을 가져가_target.npy,4,60,90,take_1,take_1,True,0.033649977296590805,0.4788506031036377,0.487499475479126
+data/processed/test/take_1/L을 가져가_target.npy,5,75,105,take_1,take_1,True,0.03592716157436371,0.4445846378803253,0.5194882154464722
+data/processed/test/take_1/L을 가져가_target.npy,6,90,120,take_1,take_1,True,0.03428560495376587,0.4651752710342407,0.5005391240119934
+data/processed/test/take_1/L을 가져가_target.npy,7,105,135,take_1,take_1,True,0.06259048730134964,0.2758605182170868,0.6615489721298218

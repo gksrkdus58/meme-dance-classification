@@ -1,0 +1,39 @@
+{
+  "experiment": "60-frame normalized MLP",
+  "input_shape": [
+    60,
+    99
+  ],
+  "hidden_layers": [
+    128,
+    64
+  ],
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "normalization": {
+    "center": "per-frame midpoint of joints 23 and 24",
+    "scale": "per-sequence median distance between hip midpoint and shoulder midpoint"
+  },
+  "class_weights": null,
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "stride": 15,
+  "train_sequences": 109,
+  "val_sequences": 47,
+  "best_epoch": 4,
+  "best_val_accuracy": 0.6382978723404256,
+  "best_epoch_metrics": {
+    "epoch": 4,
+    "train_loss": 0.25849188508790566,
+    "train_acc": 0.9541284403669725,
+    "val_loss": 1.3519628390352776,
+    "val_acc": 0.6382978723404256
+  },
+  "torch_version": "2.14.1",
+  "device": "cpu"
+}

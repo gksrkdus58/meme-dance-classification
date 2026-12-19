@@ -1,0 +1,52 @@
+{
+  "model": "checkpoints/best_dropout_added.pth",
+  "evaluation": "re-evaluation on previously inspected test videos",
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "sequence_length": 30,
+  "stride": 15,
+  "video_aggregation": "mean softmax probabilities",
+  "video_correct": 2,
+  "video_total": 3,
+  "video_accuracy": 0.6666666666666666,
+  "window_correct": 23,
+  "window_total": 31,
+  "window_accuracy": 0.7419354838709677,
+  "video_confusion_matrix": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "window_confusion_matrix": [
+    [
+      10,
+      0,
+      0
+    ],
+    [
+      0,
+      13,
+      0
+    ],
+    [
+      0,
+      8,
+      0
+    ]
+  ]
+}

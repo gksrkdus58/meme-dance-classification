@@ -1,0 +1,29 @@
+{
+  "model": "MLP: 2970 -> 128 -> 64 -> classes",
+  "input_shape": [
+    30,
+    99
+  ],
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "train_sequences": 127,
+  "val_sequences": 53,
+  "best_epoch": 3,
+  "best_val_accuracy": 0.5849056603773585,
+  "best_epoch_metrics": {
+    "epoch": 3,
+    "train_loss": 0.8268429683888052,
+    "train_acc": 0.6771653543307087,
+    "val_loss": 0.9370786435199234,
+    "val_acc": 0.5849056603773585
+  },
+  "torch_version": "2.14.1",
+  "device": "cpu"
+}
