@@ -1,0 +1,17 @@
+# 로컬 환경 / 캐시
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+__MACOSX/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+# 원본과 데모 영상은 GitHub 제출에서 제외
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[mM]4[vV]
+# 새로 재학습한 결과는 기존 제출 결과와 분리
+results/dropout_added_retrained/
+checkpoints/best_dropout_added_retrained.pth
