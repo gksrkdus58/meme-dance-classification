@@ -1,0 +1,16 @@
+{
+  "actual": "floss",
+  "actual_display": "플로스",
+  "whole_video_prediction": "floss",
+  "prediction_display": "플로스",
+  "correct": true,
+  "fps": 30,
+  "frames": 173,
+  "aggregation": "시퀀스별 예측 확률의 평균",
+  "probabilities": {
+    "floss": 0.3790665864944458,
+    "gangnam": 0.3063522279262543,
+    "take_1": 0.31458115577697754
+  },
+  "visibility_note": "NPY에 원래 검출 신뢰도가 없어 CSV의 visibility는 1.0으로 저장했습니다."
+}

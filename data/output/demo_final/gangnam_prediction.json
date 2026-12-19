@@ -1,0 +1,16 @@
+{
+  "actual": "gangnam",
+  "actual_display": "강남스타일",
+  "whole_video_prediction": "gangnam",
+  "prediction_display": "강남스타일",
+  "correct": true,
+  "fps": 30,
+  "frames": 222,
+  "aggregation": "시퀀스별 예측 확률의 평균",
+  "probabilities": {
+    "floss": 0.09688019752502441,
+    "gangnam": 0.7076170444488525,
+    "take_1": 0.19550272822380066
+  },
+  "visibility_note": "NPY에 원래 검출 신뢰도가 없어 CSV의 visibility는 1.0으로 저장했습니다."
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "class": "floss",
+    "role": "additional_validation",
+    "video": "data/extra_val_videos/플로스_추가검증.MOV",
+    "keypoints": "data/processed/extra_val/floss/플로스_추가검증_target.npy",
+    "frames": 156,
+    "fps": 30.0
+  },
+  {
+    "class": "take_1",
+    "role": "additional_validation",
+    "video": "data/extra_val_videos/L을가져가_추가검증.MOV",
+    "keypoints": "data/processed/extra_val/take_1/L을가져가_추가검증_target.npy",
+    "frames": 270,
+    "fps": 30.0
+  }
+]

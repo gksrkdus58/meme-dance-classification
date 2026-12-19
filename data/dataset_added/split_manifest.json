@@ -1,0 +1,1213 @@
+{
+  "seq_length": 30,
+  "stride": 15,
+  "labels": {
+    "floss": 0,
+    "gangnam": 1,
+    "take_1": 2
+  },
+  "videos": [
+    {
+      "source": "data/processed/train_val/floss/플로스1_target.npy",
+      "class": "floss",
+      "label": 0,
+      "split": "val",
+      "frames": 137,
+      "sequences": 8
+    },
+    {
+      "source": "data/processed/train_val/floss/플로스2_target.npy",
+      "class": "floss",
+      "label": 0,
+      "split": "train",
+      "frames": 78,
+      "sequences": 4
+    },
+    {
+      "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+      "class": "floss",
+      "label": 0,
+      "split": "train",
+      "frames": 210,
+      "sequences": 13
+    },
+    {
+      "source": "data/processed/train_val/floss/플로스3_target.npy",
+      "class": "floss",
+      "label": 0,
+      "split": "train",
+      "frames": 138,
+      "sequences": 8
+    },
+    {
+      "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+      "class": "gangnam",
+      "label": 1,
+      "split": "train",
+      "frames": 314,
+      "sequences": 19
+    },
+    {
+      "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+      "class": "gangnam",
+      "label": 1,
+      "split": "val",
+      "frames": 347,
+      "sequences": 22
+    },
+    {
+      "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+      "class": "gangnam",
+      "label": 1,
+      "split": "train",
+      "frames": 177,
+      "sequences": 10
+    },
+    {
+      "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+      "class": "gangnam",
+      "label": 1,
+      "split": "train",
+      "frames": 259,
+      "sequences": 16
+    },
+    {
+      "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+      "class": "gangnam",
+      "label": 1,
+      "split": "train",
+      "frames": 320,
+      "sequences": 20
+    },
+    {
+      "source": "data/processed/train_val/take_1/L을 가져가 복사본_target.npy",
+      "class": "take_1",
+      "label": 2,
+      "split": "train",
+      "frames": 57,
+      "sequences": 2
+    },
+    {
+      "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+      "class": "take_1",
+      "label": 2,
+      "split": "val",
+      "frames": 372,
+      "sequences": 23
+    },
+    {
+      "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+      "class": "take_1",
+      "label": 2,
+      "split": "train",
+      "frames": 382,
+      "sequences": 24
+    },
+    {
+      "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+      "class": "take_1",
+      "label": 2,
+      "split": "train",
+      "frames": 214,
+      "sequences": 13
+    }
+  ],
+  "sequences": {
+    "train": [
+      {
+        "index": 0,
+        "source": "data/processed/train_val/floss/플로스2_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 1,
+        "source": "data/processed/train_val/floss/플로스2_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 2,
+        "source": "data/processed/train_val/floss/플로스2_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 3,
+        "source": "data/processed/train_val/floss/플로스2_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 4,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 5,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 6,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 7,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 8,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 9,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 10,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 11,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 12,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 13,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 14,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 15,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 16,
+        "source": "data/processed/train_val/floss/플로스3 2_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      },
+      {
+        "index": 17,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 18,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 19,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 20,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 21,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 22,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 23,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 24,
+        "source": "data/processed/train_val/floss/플로스3_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 25,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 26,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 27,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 28,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 29,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 30,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 31,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 32,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 33,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 34,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 35,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 36,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 37,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      },
+      {
+        "index": 38,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 195,
+        "end_frame_exclusive": 225
+      },
+      {
+        "index": 39,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 210,
+        "end_frame_exclusive": 240
+      },
+      {
+        "index": 40,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 225,
+        "end_frame_exclusive": 255
+      },
+      {
+        "index": 41,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 240,
+        "end_frame_exclusive": 270
+      },
+      {
+        "index": 42,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 255,
+        "end_frame_exclusive": 285
+      },
+      {
+        "index": 43,
+        "source": "data/processed/train_val/gangnam/강남스타일1_target.npy",
+        "start_frame": 270,
+        "end_frame_exclusive": 300
+      },
+      {
+        "index": 44,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 45,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 46,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 47,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 48,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 49,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 50,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 51,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 52,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 53,
+        "source": "data/processed/train_val/gangnam/강남스타일3(2)_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 54,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 55,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 56,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 57,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 58,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 59,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 60,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 61,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 62,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 63,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 64,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 65,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 66,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      },
+      {
+        "index": 67,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 195,
+        "end_frame_exclusive": 225
+      },
+      {
+        "index": 68,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 210,
+        "end_frame_exclusive": 240
+      },
+      {
+        "index": 69,
+        "source": "data/processed/train_val/gangnam/강남스타일3_target.npy",
+        "start_frame": 225,
+        "end_frame_exclusive": 255
+      },
+      {
+        "index": 70,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 71,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 72,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 73,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 74,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 75,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 76,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 77,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 78,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 79,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 80,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 81,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 82,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      },
+      {
+        "index": 83,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 195,
+        "end_frame_exclusive": 225
+      },
+      {
+        "index": 84,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 210,
+        "end_frame_exclusive": 240
+      },
+      {
+        "index": 85,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 225,
+        "end_frame_exclusive": 255
+      },
+      {
+        "index": 86,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 240,
+        "end_frame_exclusive": 270
+      },
+      {
+        "index": 87,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 255,
+        "end_frame_exclusive": 285
+      },
+      {
+        "index": 88,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 270,
+        "end_frame_exclusive": 300
+      },
+      {
+        "index": 89,
+        "source": "data/processed/train_val/gangnam/강남스타일4_target.npy",
+        "start_frame": 285,
+        "end_frame_exclusive": 315
+      },
+      {
+        "index": 90,
+        "source": "data/processed/train_val/take_1/L을 가져가 복사본_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 91,
+        "source": "data/processed/train_val/take_1/L을 가져가 복사본_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 92,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 93,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 94,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 95,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 96,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 97,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 98,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 99,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 100,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 101,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 102,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 103,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 104,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      },
+      {
+        "index": 105,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 195,
+        "end_frame_exclusive": 225
+      },
+      {
+        "index": 106,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 210,
+        "end_frame_exclusive": 240
+      },
+      {
+        "index": 107,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 225,
+        "end_frame_exclusive": 255
+      },
+      {
+        "index": 108,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 240,
+        "end_frame_exclusive": 270
+      },
+      {
+        "index": 109,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 255,
+        "end_frame_exclusive": 285
+      },
+      {
+        "index": 110,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 270,
+        "end_frame_exclusive": 300
+      },
+      {
+        "index": 111,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 285,
+        "end_frame_exclusive": 315
+      },
+      {
+        "index": 112,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 300,
+        "end_frame_exclusive": 330
+      },
+      {
+        "index": 113,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 315,
+        "end_frame_exclusive": 345
+      },
+      {
+        "index": 114,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 330,
+        "end_frame_exclusive": 360
+      },
+      {
+        "index": 115,
+        "source": "data/processed/train_val/take_1/L을 가져가2_target.npy",
+        "start_frame": 345,
+        "end_frame_exclusive": 375
+      },
+      {
+        "index": 116,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 117,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 118,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 119,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 120,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 121,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 122,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 123,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 124,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 125,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 126,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 127,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 128,
+        "source": "data/processed/train_val/take_1/L을 가져가3 2_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      }
+    ],
+    "val": [
+      {
+        "index": 0,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 1,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 2,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 3,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 4,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 5,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 6,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 7,
+        "source": "data/processed/train_val/floss/플로스1_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 8,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 9,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 10,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 11,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 12,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 13,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 14,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 15,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 16,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 17,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 18,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 19,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 20,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      },
+      {
+        "index": 21,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 195,
+        "end_frame_exclusive": 225
+      },
+      {
+        "index": 22,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 210,
+        "end_frame_exclusive": 240
+      },
+      {
+        "index": 23,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 225,
+        "end_frame_exclusive": 255
+      },
+      {
+        "index": 24,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 240,
+        "end_frame_exclusive": 270
+      },
+      {
+        "index": 25,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 255,
+        "end_frame_exclusive": 285
+      },
+      {
+        "index": 26,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 270,
+        "end_frame_exclusive": 300
+      },
+      {
+        "index": 27,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 285,
+        "end_frame_exclusive": 315
+      },
+      {
+        "index": 28,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 300,
+        "end_frame_exclusive": 330
+      },
+      {
+        "index": 29,
+        "source": "data/processed/train_val/gangnam/강남스타일2_target.npy",
+        "start_frame": 315,
+        "end_frame_exclusive": 345
+      },
+      {
+        "index": 30,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 0,
+        "end_frame_exclusive": 30
+      },
+      {
+        "index": 31,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 15,
+        "end_frame_exclusive": 45
+      },
+      {
+        "index": 32,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 30,
+        "end_frame_exclusive": 60
+      },
+      {
+        "index": 33,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 45,
+        "end_frame_exclusive": 75
+      },
+      {
+        "index": 34,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 60,
+        "end_frame_exclusive": 90
+      },
+      {
+        "index": 35,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 75,
+        "end_frame_exclusive": 105
+      },
+      {
+        "index": 36,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 90,
+        "end_frame_exclusive": 120
+      },
+      {
+        "index": 37,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 105,
+        "end_frame_exclusive": 135
+      },
+      {
+        "index": 38,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 120,
+        "end_frame_exclusive": 150
+      },
+      {
+        "index": 39,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 135,
+        "end_frame_exclusive": 165
+      },
+      {
+        "index": 40,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 150,
+        "end_frame_exclusive": 180
+      },
+      {
+        "index": 41,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 165,
+        "end_frame_exclusive": 195
+      },
+      {
+        "index": 42,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 180,
+        "end_frame_exclusive": 210
+      },
+      {
+        "index": 43,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 195,
+        "end_frame_exclusive": 225
+      },
+      {
+        "index": 44,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 210,
+        "end_frame_exclusive": 240
+      },
+      {
+        "index": 45,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 225,
+        "end_frame_exclusive": 255
+      },
+      {
+        "index": 46,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 240,
+        "end_frame_exclusive": 270
+      },
+      {
+        "index": 47,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 255,
+        "end_frame_exclusive": 285
+      },
+      {
+        "index": 48,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 270,
+        "end_frame_exclusive": 300
+      },
+      {
+        "index": 49,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 285,
+        "end_frame_exclusive": 315
+      },
+      {
+        "index": 50,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 300,
+        "end_frame_exclusive": 330
+      },
+      {
+        "index": 51,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 315,
+        "end_frame_exclusive": 345
+      },
+      {
+        "index": 52,
+        "source": "data/processed/train_val/take_1/L을 가져가1_target.npy",
+        "start_frame": 330,
+        "end_frame_exclusive": 360
+      }
+    ]
+  }
+}
