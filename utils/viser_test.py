@@ -15,7 +15,7 @@ class PoseViser:
     def __init__(self, grid_size=2.0, grid_spacing=0.2, fps=30):
         self.fps = fps
         self.server = viser.ViserServer()
-        print("Open browser → http://localhost:4242")
+        print(f"Open browser → http://localhost:{self.server.get_port()}")
 
         self._add_ground_grid(grid_size, grid_spacing)
         self._init_pose_handles()
